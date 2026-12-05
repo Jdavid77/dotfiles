@@ -28,6 +28,9 @@
 {{-   $email = promptStringOnce . "email" "Enter your email for work computer" -}}
 {{- end -}}
 
+[bitwarden]
+  unlock = "auto"
+
 [data]
   email = {{ $email | quote }}
   name = {{ $name | quote }}
